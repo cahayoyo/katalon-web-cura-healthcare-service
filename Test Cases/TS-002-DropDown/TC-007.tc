@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Open login via login button</description>
+   <name>TC-007</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>610bd567-3909-406e-b0ad-bc52e27eea7a</testCaseGuid>
+</TestCaseEntity>

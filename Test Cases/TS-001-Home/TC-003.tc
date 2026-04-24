@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify button click twitter</description>
+   <name>TC-003</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c33c90c4-dfdc-4328-8186-4547bf5f7900</testCaseGuid>
+</TestCaseEntity>

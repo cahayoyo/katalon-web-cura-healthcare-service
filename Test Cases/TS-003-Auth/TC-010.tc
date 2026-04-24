@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Succesfully logout</description>
+   <name>TC-010</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2117740a-3393-446a-9a57-8de3a26d5e5b</testCaseGuid>
+</TestCaseEntity>

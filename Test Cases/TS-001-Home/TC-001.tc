@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifying elements in home page</description>
+   <name>TC-001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>336052c9-f84b-4361-bdea-df5152556f56</testCaseGuid>
+</TestCaseEntity>

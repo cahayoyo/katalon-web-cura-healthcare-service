@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Open CURA Home via CURA Healthcare button</description>
+   <name>TC-005</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2dcf0f47-cb4c-4ab9-a585-980f7e7b627d</testCaseGuid>
+</TestCaseEntity>

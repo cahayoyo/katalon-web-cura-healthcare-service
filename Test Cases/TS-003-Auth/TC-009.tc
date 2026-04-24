@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Succesfully login using valid credential</description>
+   <name>TC-009</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6fcadc8c-440a-4eef-8f6b-76465dd52330</testCaseGuid>
+</TestCaseEntity>

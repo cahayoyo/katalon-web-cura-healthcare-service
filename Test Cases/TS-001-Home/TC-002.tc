@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Opening Cura Facebook</description>
+   <name>TC-002</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>23d86de3-09bf-4689-b512-d213c7238b3c</testCaseGuid>
+</TestCaseEntity>

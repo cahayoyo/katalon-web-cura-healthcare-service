@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify button click dribble</description>
+   <name>TC-004</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>efa37528-a1d6-4de9-99da-b5a33c39c4d3</testCaseGuid>
+</TestCaseEntity>
